@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto Chapeação Curitibanos</title>
+
+<link href="https://scontent.flaj2-1.fna.fbcdn.net/v/t39.30808-6/505086714_3247189352088958_2649142730822139446_n.jpg?stp=dst-jpg_tt6&cstp=mx2232x818&ctp=s590x590&_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Tr49CoV-zzoQ7kNvwHte2iR&_nc_oc=Adpln8-HK2eH1Z7oSJk1dPzMCYaVt_f8xqyEkh36RK56uiz3LPaC6TpZoXHTZBK1SM4J3lTdJFuuCI7aeJ6Aa8d0&_nc_zt=23&_nc_ht=scontent.flaj2-1.fna&_nc_gid=RLpsnxL55NONI6XlW69IUQ&_nc_ss=7b289&oh=00_Af8IDUzUFLT7Z4lq82phjR4mdr2Cr0IlzRSoXp1bP6ddsg&oe=6A38F605" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(0,0,0,.9);
+    backdrop-filter:blur(10px);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#ff0000;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#ff0000;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url('https://scontent.flaj2-1.fna.fbcdn.net/v/t39.30808-6/505086714_3247189352088958_2649142730822139446_n.jpg?stp=dst-jpg_tt6&cstp=mx2232x818&ctp=s590x590&_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Tr49CoV-zzoQ7kNvwHte2iR&_nc_oc=Adpln8-HK2eH1Z7oSJk1dPzMCYaVt_f8xqyEkh36RK56uiz3LPaC6TpZoXHTZBK1SM4J3lTdJFuuCI7aeJ6Aa8d0&_nc_zt=23&_nc_ht=scontent.flaj2-1.fna&_nc_gid=RLpsnxL55NONI6XlW69IUQ&_nc_ss=7b289&oh=00_Af8IDUzUFLT7Z4lq82phjR4mdr2Cr0IlzRSoXp1bP6ddsg&oe=6A38F605');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.hero-content span{
+    color:#ff0000;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#ff0000;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+    color:black;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.titulo{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:50px;
+}
+
+.titulo span{
+    color:#ff0000;
+}
+
+.sobre{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.sobre img{
+    width:100%;
+    border-radius:15px;
+}
+
+.sobre-texto p{
+    line-height:1.8;
+    color:#ccc;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#181818;
+    padding:30px;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,60,0,.5);
+}
+
+.card h3{
+    color:#ff0202;
+    margin-bottom:15px;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+}
+
+.contato{
+    text-align:center;
+}
+
+.contato p{
+    margin:15px 0;
+    color:#ccc;
+}
+
+.whatsapp{
+    display:inline-block;
+    margin-top:25px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:50px;
+    font-weight:bold;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:30px;
+    color:#888;
+}
+
+@media(max-width:900px){
+
+.hero-content h1{
+    font-size:40px;
+}
+
+.sobre{
+    grid-template-columns:1fr;
+}
+
+.menu{
+    display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">AUTO CHAPEAÇÃO CURITIBANOS</div>
+
+        <div class="menu">
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#contato">Contato</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Seu carro <span>novo novamente</span></h1>
+
+        <p>
+            Especialistas em chapeação, pintura automotiva,
+            polimento e restauração completa.
+        </p>
+
+        <a href="#contato" class="btn">Solicitar Orçamento</a>
+    </div>
+</section>
+
+<section id="sobre">
+
+<h2 class="titulo">Sobre <span>Nós</span></h2>
+
+<div class="sobre">
+
+<img src="https://scontent.flaj2-1.fna.fbcdn.net/v/t39.30808-6/507701502_3258573760950517_8112817039097980028_n.jpg?stp=dst-jpg_tt6&cstp=mx560x315&ctp=s560x315&_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-u5hxVBciCcQ7kNvwFjXQpg&_nc_oc=AdoZY9u0ZbjYn3L04DeWOAFDLSrruhqkAeIhgwebE1fHLOInXYZhSUhyIUBqSP7NOn_ZS5NKz7GayX4Kik1UTzK7&_nc_zt=23&_nc_ht=scontent.flaj2-1.fna&_nc_gid=WBdxVAWo74Z74mKFdiVOzw&_nc_ss=7b289&oh=00_Af8zCSCRLRg20qyMgJIYtKkh4V7Un6bvuQjEHl3VPTXz0Q&oe=6A38F81A">
+
+<div class="sobre-texto">
+
+<p>
+Empresa  consolidada a 43 anos no mercado
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="servicos">
+
+<h2 class="titulo">Nossos <span>Serviços</span></h2>
+
+<div class="cards">
+
+<div class="card">
+<h3> Chapeação</h3>
+<p>Correção de amassados e danos estruturais.</p>
+</div>
+
+<div class="card">
+<h3> Pintura</h3>
+<p>Pintura completa e retoques de alta qualidade.</p>
+</div>
+
+<div class="card">
+<h3> Polimento</h3>
+<p>Espelhamento e revitalização da pintura.</p>
+</div>
+
+<div class="card">
+<h3> Seguradoras</h3>
+<p>Atendimento para sinistros e seguradoras.</p>
+</div>
+
+<div class="card">
+<h3> Funilaria</h3>
+<p>Reparos rápidos e alinhamento de peças.</p>
+</div>
+
+<div class="card">
+<h3> Peças</h3>
+<p>Venda de peças novas e usadas</p>
+</div>
+
+
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2 class="titulo">Nossos <span>Trabalhos</span></h2>
+
+<div class="galeria">
+
+<img src="https://scontent.flaj2-1.fna.fbcdn.net/v/t1.6435-9/146514348_1947380728736500_3498106615026285065_n.jpg?stp=dst-jpg_tt6&cstp=mx960x531&ctp=s960x531&_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ZdV2QQ-ya-gQ7kNvwHxnrFV&_nc_oc=Adoiw5uoNGhgzkL4EiKW8gUo6Hd4K6ePi4R2F_set5Z6yna5vvAXh2LIq8db-LjNh0o9fWvL_lCT0gCYjjSVDSjR&_nc_zt=23&_nc_ht=scontent.flaj2-1.fna&_nc_gid=JsymxEMepxdxqRe2k7-67w&_nc_ss=7b289&oh=00_Af-BV1rA6JHBMshExNiuT1b1b-7sZMGJ2dGBYS8SMKp8BQ&oe=6A5A9693">
+
+<img src="https://scontent.flaj2-1.fna.fbcdn.net/v/t1.6435-9/143908613_1947380702069836_7669173311734036933_n.jpg?stp=dst-jpg_tt6&cstp=mx898x960&ctp=s898x960&_nc_cat=109&ccb=1-7&_nc_sid=833d8c&_nc_ohc=J9NAIsTMSskQ7kNvwFFw8QW&_nc_oc=Adp0pKU7kttcJykSBjygO3sNyghRP0INv8HRm55pRNCQEyTKkSYUaTJ9KqtocnDGBncZ1NXznBZRx_t04Zrfhr8e&_nc_zt=23&_nc_ht=scontent.flaj2-1.fna&_nc_gid=PHE9iCrq4egyXimAxbY1pA&_nc_ss=7b289&oh=00_Af9zUQpBLJfP7UfLSYxPZ9qQsY3bKnXsAufmIHBg1OWubg&oe=6A5AA453">
+
+<img src="https://scontent.flaj2-1.fna.fbcdn.net/v/t39.30808-6/506403547_3254216788052881_4664230234949424425_n.jpg?stp=dst-jpg_tt6&cstp=mx960x576&ctp=p235x350&_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_ohc=9C0J3mnWVLkQ7kNvwEZOVdF&_nc_oc=AdovawEsfpSsBRfV9oDxb50bvC_qzqh83er7xU5RO8FG5WkEdiCEAODZkMao-MbDUYamvz7_LVkziUwXVnPtRrKf&_nc_zt=23&_nc_ht=scontent.flaj2-1.fna&_nc_gid=rEvhQcbjm7lXXZzZUYUGjg&_nc_ss=7b289&oh=00_Af9eCBkbc29M7hqfszriIs_jcJpbjS8s3ubIdleSvFP0UA&oe=6A38ECC4">
+
+</div>
+
+</section>
+
+<section id="contato">
+
+<h2 class="titulo">Entre em <span>Contato</span></h2>
+
+<div class="contato">
+
+<p> Curitibanos</p>
+<p>📞  49 93381-5668</p>
+<p>    49 99836-0632</p>
+<p>✉ autochapeacaocuritibanos@gmail.com</p>
+
+<a class="whatsapp" href="https://wa.me/5549933815668">
+ Primeiro contato
+</a>
+<a class="whatsapp" href="https://wa.me/5549998360632">
+ Segundo contato
+</a>
+</div>
+
+</section>
+
+<footer>
+© 2026 AUTO CHAPEAÇÃO CURITIBANOS • Todos os direitos reservados
+</footer>
+
+</body>
+</html>
